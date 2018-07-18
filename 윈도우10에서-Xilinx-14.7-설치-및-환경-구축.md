@@ -2,8 +2,10 @@
 
 # xilinx ISE 개발툴에 대하여
 ## ISE와 Vivado
-xilinx는 ISE에 대한 지원을 2013.10.13까지 하고 그만둠.  
+xilinx는 ISE에 대한 지원을 2013.10.13까지 하고 종료.
 이후부터는 Vivado로 올인.  
+따라서, 모델에 따라 어느 개발툴을 사용할 수 있는지 고려 필요.  
+
 ## ISE 지원 모델 및 지원 운영체제
 ### 지원모델
  Spartan®-6, Virtex®-6, CoolRunner™ devices 포함 이전 모델들
