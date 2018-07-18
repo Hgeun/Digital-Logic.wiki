@@ -14,9 +14,6 @@ xilinx는 ISE에 대한 지원을 2013.10.13까지 하고 종료.
 *윈도우 10 (아래 설치 항목에 있는 별도 설정 과정을 거쳐야 사용가능)
 
 
-## ISE webpack 라이센스 지원 모델
-![webpack](https://user-images.githubusercontent.com/33209778/42881648-c347a738-8ad2-11e8-8c14-2d41298618f5.png)
- 
 # xilinx 설치
 ## xilinx 14.7
 [xilinx 14.7 download](https://www.xilinx.com/registration/sign-in.html?oamProtectedResource=wh%3Dwww.xilinx.com%20wu%3D%2Fmember%2Fforms%2Fdownload%2Fxef.html%3Ffilename%3DXilinx_ISE_DS_Win_14.7_1015_1.tar%20wo%3D1%20rh%3Dhttps%3A%2F%2Fwww.xilinx.com%20ru%3D%252Fmember%252Fforms%252Fdownload%252Fxef.html%20rq%3Dfilename%253DXilinx_ISE_DS_Win_14.7_1015_1.tar)  
@@ -51,3 +48,17 @@ To fix it, we have to force PlanAhead to always run in 32-bit mode.
   
 출처 : [Guide: Getting Xilinx ISE to work with Windows 8 / Windows 10 (64-bit)](http://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/)  
   
+# ISE 라이센스
+## ISE 30일 라이센스로 등록하기
+1. ISE Project Navigator에서 메뉴바에서 Help -> Manage License... 클릭  
+1. Xilinx License Configuration Manager 창이 켜지고, Acquire a License 탭에서 Start 30 Day Evaluation 선택 후 Next 클릭
+1. Connect Now 클릭 후 로그인
+1. Product Licensing - Name and Address Verification 항목 채우고 Next
+1. Vivado Design Suite (No ISE): 30-Day Evaluation License 선택하고 Generate Node-Locked License 클릭
+1. 메일로 라이센스 파일을 저장 
+1. Xilinx License Configuration Manager에서 Manage Licenses 탭으로 이동
+1. Load License... 클릭하여 저장한 라이센스 파일을 로드
+
+## ISE webpack 라이센스 지원 모델
+![webpack](https://user-images.githubusercontent.com/33209778/42881648-c347a738-8ad2-11e8-8c14-2d41298618f5.png)
+ 
