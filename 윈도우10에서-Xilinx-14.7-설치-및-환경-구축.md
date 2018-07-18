@@ -60,5 +60,6 @@ To fix it, we have to force PlanAhead to always run in 32-bit mode.
 1. Load License... 클릭하여 저장한 라이센스 파일을 로드
 
 ## ISE webpack 라이센스 지원 모델
+단, all이라 표시된 모델도 ISE 지원이 종료된 시점 이후로 나온 모델군에 있다면 다시 찾아볼 필요 있음.
 ![webpack](https://user-images.githubusercontent.com/33209778/42881648-c347a738-8ad2-11e8-8c14-2d41298618f5.png)
  
