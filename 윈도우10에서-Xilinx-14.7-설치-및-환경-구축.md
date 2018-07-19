@@ -61,7 +61,10 @@ To fix it, we have to force PlanAhead to always run in 32-bit mode.
 1. Load License... 클릭하여 저장한 라이센스 파일을 로드
 
 ## ISE webpack 라이센스 지원 모델
-단, all이라 표시된 모델도 ISE 지원이 종료된 시점 이후로 나온 모델군에 있다면 다시 찾아볼 필요 있음.  
+단, all이라 표시된 모델도 ISE 지원이 종료된 시점 이후로   
+출시된 모델은 다시 찾아볼 필요 있음.  
+또한, xilinx의 라이센스 정책에 따라 변경될 수 있으므로  
+공식 홈페이지에서 정확한 확인이 필요함.
 ![webpack](https://user-images.githubusercontent.com/33209778/42881648-c347a738-8ad2-11e8-8c14-2d41298618f5.png)
  
 ## Vivado webpack 라이센스 지원 모델
