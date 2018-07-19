@@ -1,6 +1,7 @@
 -- 공식 xilinx 안내 => [xilnix](https://www.xilinx.com/products/design-tools/ise-design-suite.html)  
-
-# xilinx ISE 개발툴에 대하여
+-- 사용 fpga = xc3s2000  
+  
+# xilinx ISE 개발툴에 대하여  
 ## ISE와 Vivado
 xilinx는 ISE에 대한 지원을 2013.10.13까지 하고 종료.
 이후부터는 Vivado로 올인.  
