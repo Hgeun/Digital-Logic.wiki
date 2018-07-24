@@ -49,7 +49,11 @@ To fix it, we have to force PlanAhead to always run in 32-bit mode.
   
 출처 : [Guide: Getting Xilinx ISE to work with Windows 8 / Windows 10 (64-bit)](http://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/)  
   
-# ISE 라이센스
+# ISE 라이센스  
+  
+- ISE에서 지원하는 모든 모델을 한시적으로 이용하고 싶다면 30일 라이센스 사용  
+- ISE webpack edition에서 지원하는 모델만 이용한다면 webpack 라이센스 사용  
+  
 ## ISE 30일 라이센스로 등록하기
 1. ISE Project Navigator에서 메뉴바에서 Help -> Manage License... 클릭  
 1. Xilinx License Configuration Manager 창이 켜지고, Acquire a License 탭에서 Start 30 Day Evaluation 선택 후 Next 클릭
